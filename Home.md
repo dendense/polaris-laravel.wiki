@@ -158,3 +158,5 @@
 * url : http://localhost:8000/api/v1/user/follow
 
 * method : **GET/HEAD**
+
+> _If you have a question about the API you can mail me at : reichan.muhammad@gmail.com or DM me at instagram : @reichanm. Thank you for reading this, goodluck_ -Kiichun
